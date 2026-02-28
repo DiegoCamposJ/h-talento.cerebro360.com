@@ -1,0 +1,3 @@
+insert into cerebro_app.variables (herramienta_id,slug, descripcion, descripcion2, descripcion3, estado, color, tipo, situacion_id, pareja, usuario_registra, usuario_actualiza, created_at, updated_at)
+SELECT  6, CONCAT(slug , 'qv2'), descripcion, descripcion2, descripcion3, estado, color, tipo, situacion_id, pareja, usuario_registra, usuario_actualiza, created_at, updated_at
+FROM cerebro_app.variables where herramienta_id = 1;

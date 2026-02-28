@@ -1,0 +1,55 @@
+@extends('layouts.app')
+@section('content')
+@include('alerts.success')
+@include('alerts.danger')
+@include('alerts.errors')
+
+@section('title', 'Carga Masiva')
+
+
+    {!! Form::open(array('action' => array('EvaluacionController@procesarBatchEvaluaciones', $empresa_slug), 'method' => 'POST', 'files' => true))  !!}
+
+    @csrf
+    <div class="row">
+
+        <div class="col-sm-3">
+        </div>
+        <div class="col-sm-6">
+            <div id="panel-1" class="panel">
+                <div class="panel-hdr">
+                    <h2>
+                        Carga Masiva Participantes
+                    </h2>
+                    <br>
+
+                </div>
+                <div class="panel-container show">
+                    <div class="panel-content">
+                        <div class="row">
+                            <div class="col-sm-6">
+
+                            </div>
+                            <div class="col-sm-6">
+                                    <label class="form-label" for="simpleinput">Número Participantes</label>
+                            </div>
+                        </div>
+                        <br><br>
+                        <div class="form-group text-center">
+                            <button type="submit" class="btn btn-secondary">
+                                {{ __('Vincular Resultados') }}
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <div class="col-sm-3">
+        </div>
+    </div>
+</form>
+
+
+
+
+@endsection
